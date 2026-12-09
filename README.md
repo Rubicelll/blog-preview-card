@@ -38,8 +38,8 @@ Experience a clean and consistent layout.
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [blog-preview-card](https://github.com/Rubicelll/blog-preview-card)
+- Live Site URL: [blog-preview-card](https://rubicelll.github.io/blog-preview-card/)
 
 ## My process
 
@@ -88,5 +88,5 @@ I also plan to keep building projects to strengthen my frontend development fund
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Frontend Mentor - [@Rubicelll](https://www.frontendmentor.io/profile/Rubicelll)
+- GitHub -[@Rubicelll](https://github.com/Rubicelll)
