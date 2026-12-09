@@ -1,0 +1,95 @@
+:root{
+  --Yellow: hsl(47, 88%, 63%);
+  --White: hsl(0, 0%, 100%);
+  --Gray-500: hsl(0, 0%, 42%);
+  --Gray-950: hsl(0, 0%, 7%);
+}
+
+*{
+  margin: 0;
+}
+
+body{
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 16px;
+  box-sizing: border-box;
+  background-color: var(--Yellow);
+  font-size: 16px;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+.card{
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 10px 10px;
+}
+.card{
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: var(--White);
+}
+.card__image{
+  width: 100%;
+  margin-bottom: 16px;
+}
+.card__badge{
+  display: inline-block;
+  width: max-content;
+  margin-bottom: 8px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: var(--Yellow);
+  font-weight: bold;
+}
+.card__publication-date{
+  margin-bottom: 8px;
+}
+.card__title{
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: var(--Gray-950);
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+.card__title:hover{
+  color: var(--Yellow);
+  cursor: pointer;
+}
+.card__description{
+  margin-bottom: 16px;
+  color: var(--Gray-500);
+}
+.card__avatar{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.card__avatar > img{
+  width: 30px;
+  margin-right: 8px;
+}
+.card__avatar > small{
+  font-weight: bold;
+}
+
+@media (min-width: 375px) {
+  .card{
+    width: 300px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .card{
+    width: 350;
+  }
+}
+
+
